@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Lookout.Application/Lookout.Application.csproj" />
+    <Project Path="src/Lookout.CLI/Lookout.CLI.csproj" />
+    <Project Path="src/Lookout.Domain/Lookout.Domain.csproj" />
+    <Project Path="src/Lookout.Infrastructure/Lookout.Infrastructure.csproj" />
+    <Project Path="src/Lookout.Simulation/Lookout.Simulation.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Lookout.Tests/Lookout.Tests.csproj" />
+  </Folder>
+</Solution>
